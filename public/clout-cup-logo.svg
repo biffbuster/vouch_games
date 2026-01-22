@@ -1,0 +1,8 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- CC Icon -->
+  <rect x="0" y="5" width="50" height="50" rx="12" fill="#0052FF"/>
+  <text x="25" y="40" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="24" fill="white">CC</text>
+
+  <!-- Clout Cup Text -->
+  <text x="62" y="40" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#C1C0B6">Clout Cup</text>
+</svg>
